@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1675
+# TOTAL: 1680
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -386,6 +386,7 @@ payload:
   - DOMAIN-SUFFIX,cloudseekr.com
   - DOMAIN-SUFFIX,cmbc.run
   - DOMAIN-SUFFIX,cmhk.com
+  - DOMAIN-SUFFIX,cmrh.com
   - DOMAIN-SUFFIX,cn-music.mefun.vip
   - DOMAIN-SUFFIX,cnb.space
   - DOMAIN-SUFFIX,cocav.com
@@ -403,6 +404,7 @@ payload:
   - DOMAIN-SUFFIX,cqnbmarathon.com
   - DOMAIN-SUFFIX,crrcgo.cc
   - DOMAIN-SUFFIX,crtyhr.com
+  - DOMAIN-SUFFIX,csasnet.net
   - DOMAIN-SUFFIX,csqaq.com
   - DOMAIN-SUFFIX,csrqoa.com
   - DOMAIN-SUFFIX,ctzpj.com
@@ -932,6 +934,7 @@ payload:
   - DOMAIN-SUFFIX,mulingyuer.com
   - DOMAIN-SUFFIX,myfenghua.com
   - DOMAIN-SUFFIX,mykuaidi.com
+  - DOMAIN-SUFFIX,mynocode.host
   - DOMAIN-SUFFIX,myrny.xin
   - DOMAIN-SUFFIX,myshopex.com
   - DOMAIN-SUFFIX,mystery0.vip
@@ -1396,6 +1399,7 @@ payload:
   - DOMAIN-SUFFIX,yicaiykt.com
   - DOMAIN-SUFFIX,yikeapi.com
   - DOMAIN-SUFFIX,yingshi.dog
+  - DOMAIN-SUFFIX,yinuofuli.com
   - DOMAIN-SUFFIX,yishares.com
   - DOMAIN-SUFFIX,yiso.fun
   - DOMAIN-SUFFIX,yixc.com
@@ -1410,6 +1414,7 @@ payload:
   - DOMAIN-SUFFIX,yojoy.vip
   - DOMAIN-SUFFIX,yongyu.xyz
   - DOMAIN-SUFFIX,yooc.me
+  - DOMAIN-SUFFIX,yoouxuan.com
   - DOMAIN-SUFFIX,youkuimg.icu
   - DOMAIN-SUFFIX,youqian.pro
   - DOMAIN-SUFFIX,youzhiyouxing.com
