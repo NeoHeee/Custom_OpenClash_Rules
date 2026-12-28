@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1818
+# TOTAL: 1822
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -897,6 +897,7 @@ payload:
   - DOMAIN-SUFFIX,laogongju.com
   - DOMAIN-SUFFIX,latexlive.com
   - DOMAIN-SUFFIX,laupqc.com
+  - DOMAIN-SUFFIX,lckmzx.com
   - DOMAIN-SUFFIX,ldboost.com
   - DOMAIN-SUFFIX,ldd678.com
   - DOMAIN-SUFFIX,leadweigh.com
@@ -1228,6 +1229,7 @@ payload:
   - DOMAIN-SUFFIX,shuqiandiqiu.com
   - DOMAIN-SUFFIX,shytkjgs.com
   - DOMAIN-SUFFIX,shyxhy.com
+  - DOMAIN-SUFFIX,sinocld.com
   - DOMAIN-SUFFIX,sisiim.com
   - DOMAIN-SUFFIX,sixloy428.top
   - DOMAIN-SUFFIX,sjchess.com
@@ -1253,6 +1255,7 @@ payload:
   - DOMAIN-SUFFIX,spisec.com
   - DOMAIN-SUFFIX,spst1.com
   - DOMAIN-SUFFIX,sptv.ii00.cc
+  - DOMAIN-SUFFIX,sqwannet.com
   - DOMAIN-SUFFIX,ssjj2.com
   - DOMAIN-SUFFIX,stargame.group
   - DOMAIN-SUFFIX,starlink.uno
@@ -1322,6 +1325,7 @@ payload:
   - DOMAIN-SUFFIX,tianlala.com
   - DOMAIN-SUFFIX,tianruo.xyz
   - DOMAIN-SUFFIX,timbrd.com
+  - DOMAIN-SUFFIX,timebook.cc
   - DOMAIN-SUFFIX,tixue.net
   - DOMAIN-SUFFIX,tjfuxinjia.com
   - DOMAIN-SUFFIX,tjnhscgs.com
